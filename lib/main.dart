@@ -42,7 +42,7 @@ class TeladDesign extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         title: const Text(
-          'Vingadores Ultimato',
+          'A Barraca do Beijo',
           style: TextStyle(
             fontSize: 30,
             fontWeight: FontWeight.bold,
@@ -56,12 +56,12 @@ class TeladDesign extends StatelessWidget {
       body: Column(
         children: [
           const TextosPergunta(
-            'Vingadores Ultimato é um filme da Marvel que mostra a batalha final dos heróis contra Thanos. O filme apresenta muita ação, emoção e viagens no tempo. É considerado um dos maiores filmes de super-heróis já lançados.',
+            'O filme A Barraca do Beijo acompanha Elle e Lee, melhores amigos que criaram regras de amizade, incluindo a proibição de se envolverem com parentes um do outro. A trama se complica quando Elle decide organizar a barraca do beijo e acaba beijando Noah, o irmão mais velho e popular de Lee. ',
           ),
           Padding(
             padding: const EdgeInsets.all(20.0),
             child: Image.network(
-              'https://acdn-us.mitiendanube.com/stores/004/687/740/products/pos-01739-adffd460d8c9d6ccf817181315324276-640-0.webp',
+              'https://www.adorocinema.com/filmes/filme-252178/',
               height: 650,
               width: 550,
               fit: BoxFit.cover,
